@@ -1,5 +1,11 @@
 ## Hi there 👋
+# Hi, I'm Shreenithi SB 👋
 
+I'm a 2nd year B.E. CSC student interested in software development and AI.
+
+- 🌱 Strengthening: Java and data structures
+- 🚀 Project: Orbital Sentinel AI, a satellite safety platform prototype
+- 🎯 Looking for: internships and chances to learn
 <!--
 **SHREENITHI2008/SHREENITHI2008** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
