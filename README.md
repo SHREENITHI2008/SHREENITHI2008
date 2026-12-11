@@ -1,4 +1,4 @@
-## Hi there 👋
+
 # Hi, I'm Shreenithi SB 👋
 
 I'm a 2nd year B.E. CSC student interested in software development and AI.
